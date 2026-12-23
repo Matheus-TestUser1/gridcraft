@@ -541,3 +541,13 @@ Brought the host forward to upstream c69c968a, retaining upstream filter refresh
 VBA shape identities/target-sheet behavior at the merge conflicts. Added the
 [current feature inventory, test evidence and remaining work](docs/vba-community-status.md).
 Upstream acceptance and cross-platform validation remain pending.
+
+
+## VBA documentation — local milestone history
+
+Reworked both community-fork READMEs to cover the local prototype through v63, the
+separate runtime/host responsibilities, original upstream proposals, current support,
+remaining work and actual verification limits. Archived 29 original v31–v58 milestone
+notes (including v55.1) and the local overview with historical notices and rebased
+links. Reconstructed the early milestone assignments from retained development
+records; v1/v2 remain grouped explicitly. No language/runtime/host behavior changed.
