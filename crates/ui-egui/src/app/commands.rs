@@ -450,6 +450,7 @@ impl SheetApp {
         self.prune_views();
         for req in self.session.take_ui_requests() {
             match req {
+                UiRequest::VbaPrint(_) => { self.message = Some(("GridCraft".into(), self.ui.language.tr("VBA printing is unavailable in this build.").into())); }
                 UiRequest::Dialog(name, params) => self.open_dialog(&name, params),
                 UiRequest::Message(m) => self.message = Some(("GridCraft".into(), m)),
                 UiRequest::EditCell(text) => {
