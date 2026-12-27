@@ -3433,6 +3433,7 @@ dependencies = [
  "gridcraft-engine",
  "gridcraft-xlsx",
  "image",
+ "libtest-mimic",
  "log",
  "serde",
  "serde_json",
