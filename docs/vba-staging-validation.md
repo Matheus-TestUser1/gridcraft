@@ -2,7 +2,7 @@
 
 This validation combines GridCraft c4bbb7f2ae4814b1ded52384b4aae8e8883db43e
 with the CI proposal from bb6523817f90a31b4135d1dee8e58c77330115f3 and the
-shared staging source at 558d543ab72ecfa1819c66ddd4603f57f1db6a81.
+shared staging source at 4839908b83d38c22c84ba9f9e56bebe76b75e3fe.
 
 The setup acquires the exact published staging revision before Cargo resolves
 the sibling path dependencies. An existing different or dirty checkout fails.
