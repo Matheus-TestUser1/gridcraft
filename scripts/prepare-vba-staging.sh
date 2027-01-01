@@ -3,7 +3,7 @@
 set -euo pipefail
 repo_root="$(pwd -P)"
 libs_root="$(dirname "$repo_root")/craft-libs"
-staging_rev=625ff095563a4896a42746d875824cfe49703aab
+staging_rev=9fbf16d80ade49e760987e69e408f21f81afb9fd
 if [[ ! -e "$libs_root" ]]; then
   git init --quiet "$libs_root"
   git -C "$libs_root" remote add origin https://github.com/Matheus-TestUser1/craft-libs.git
