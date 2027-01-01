@@ -2,7 +2,7 @@
 
 This validation combines GridCraft c4bbb7f2ae4814b1ded52384b4aae8e8883db43e
 with the CI proposal from bb6523817f90a31b4135d1dee8e58c77330115f3 and the
-shared staging source at 24b9ef34ad35c721a061f0359ace7a366f2e1c2c.
+shared staging source at 625ff095563a4896a42746d875824cfe49703aab.
 
 The setup acquires the exact published staging revision before Cargo resolves
 the sibling path dependencies. An existing different or dirty checkout fails.
@@ -26,3 +26,8 @@ Its 37 tests and all-target Clippy passed on Linux. Windows GNU all-target check
 compiled successfully. Integrated native acceptance is evaluated by this workflow.
 Application source includes the exact upstream Rust 1.101 chart correction and
 the Windows file-lock regression correction from e82ee80e2017f901e3965db583127a5ad1e97515.
+
+The shared-source follow-up 9b74339bbccdc89325729835ddac16ea2dda1ca0
+preserves ComboBox source-order semantics. Its 38 bridge tests passed on Linux.
+Both hosted legs select the application's existing craft-fonts revision, retaining
+required-font checks for the native editor build.
