@@ -2,7 +2,7 @@
 
 This validation combines GridCraft c4bbb7f2ae4814b1ded52384b4aae8e8883db43e
 with the CI proposal from bb6523817f90a31b4135d1dee8e58c77330115f3 and the
-shared staging source at 4839908b83d38c22c84ba9f9e56bebe76b75e3fe.
+shared staging source at 24b9ef34ad35c721a061f0359ace7a366f2e1c2c.
 
 The setup acquires the exact published staging revision before Cargo resolves
 the sibling path dependencies. An existing different or dirty checkout fails.
@@ -20,3 +20,9 @@ After shared ownership is accepted and the crates merge, a separate integration
 must move every craft-libs consumer to one merged revision and update the lockfile.
 The official integrated head must then pass the upstream workflows and native
 acceptance. Keep the aggregate as the integration index until those gates pass.
+
+The updated shared source includes bridge review commit dc4e79ced909a7076208b8e8196215eb1e60362f.
+Its 37 tests and all-target Clippy passed on Linux. Windows GNU all-target checks
+compiled successfully. Integrated native acceptance is evaluated by this workflow.
+Application source includes the exact upstream Rust 1.101 chart correction and
+the Windows file-lock regression correction from e82ee80e2017f901e3965db583127a5ad1e97515.
